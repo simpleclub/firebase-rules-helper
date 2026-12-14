@@ -11,9 +11,19 @@ updates:
       interval: "daily"
     reviewers:
       - IchordeDionysos
+    ignore:
+      # @types/node must match the lowest supported Node version (engines.node).
+      # Bump its major by hand together with the engines floor.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: "npm"
     directory: "/firebase-rules-generator"
     schedule:
       interval: "daily"
     reviewers:
       - IchordeDionysos
+    ignore:
+      # @types/node must match the lowest supported Node version (engines.node).
+      # Bump its major by hand together with the engines floor.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
